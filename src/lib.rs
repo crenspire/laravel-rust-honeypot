@@ -28,7 +28,7 @@
 //! (`1`), `HONEYPOT_RESPOND_WITH` (`422` or `blank`), and `HONEYPOT_REQUIRE_ON_ALL_FORMS`
 //! (`false`).
 //!
-//! The package targets Laravel Rust 0.3, which is in beta, and may need changes when the framework
+//! The package targets Laravel Rust 0.4, which is in beta, and may need changes when the framework
 //! releases breaking changes.
 
 #![warn(missing_docs)]
